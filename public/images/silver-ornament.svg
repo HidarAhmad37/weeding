@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620">
+<defs>
+  <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset=".35" stop-color="#a9a9b1"/>
+    <stop offset=".7" stop-color="#f3f2f7"/>
+    <stop offset="1" stop-color="#82828e"/>
+  </linearGradient>
+
+  <g id="flower" fill="none" stroke="url(#silver)" stroke-width="1.5">
+    <ellipse cx="0" cy="-11" rx="7" ry="13"/>
+    <ellipse cx="0" cy="-11" rx="7" ry="13" transform="rotate(45)"/>
+    <ellipse cx="0" cy="-11" rx="7" ry="13" transform="rotate(90)"/>
+    <ellipse cx="0" cy="-11" rx="7" ry="13" transform="rotate(135)"/>
+    <ellipse cx="0" cy="-11" rx="7" ry="13" transform="rotate(180)"/>
+    <ellipse cx="0" cy="-11" rx="7" ry="13" transform="rotate(225)"/>
+    <ellipse cx="0" cy="-11" rx="7" ry="13" transform="rotate(270)"/>
+    <ellipse cx="0" cy="-11" rx="7" ry="13" transform="rotate(315)"/>
+    <circle r="5" fill="#d6d5dc"/>
+    <circle r="2" fill="#777781"/>
+  </g>
+
+  <g id="vine" fill="none" stroke="url(#silver)" stroke-linecap="round">
+    <path d="M 6 210 C 15 130 95 108 102 48
+             C 108 9 48 6 38 43
+             C 29 79 80 93 77 55"
+          stroke-width="3"/>
+
+    <path d="M 15 170 C 62 136 95 145 122 108
+             C 143 77 112 61 100 83"
+          stroke-width="2"/>
+
+    <path d="M 13 115 C 44 104 51 78 41 63
+             C 24 40 10 67 29 75"
+          stroke-width="2"/>
+
+    <path d="M 30 184 Q 80 157 87 125
+             M 39 147 Q 61 121 51 98
+             M 67 137 Q 109 125 114 93"
+          stroke-width="1.5"/>
+
+    <path d="M 41 151 Q 69 137 75 151 Q 52 169 41 151 Z"
+          fill="#c8c7cf" fill-opacity=".35"/>
+
+    <path d="M 63 116 Q 43 96 52 84 Q 77 97 63 116 Z"
+          fill="#e4e3ea" fill-opacity=".4"/>
+
+    <path d="M 88 126 Q 107 109 123 120 Q 109 143 88 126 Z"
+          fill="#b5b4bf" fill-opacity=".35"/>
+
+    <path d="M 21 104 Q 5 88 17 73 Q 38 89 21 104 Z"
+          fill="#d7d6de" fill-opacity=".35"/>
+
+    <use href="#flower" transform="translate(101 48) scale(.9)"/>
+    <use href="#flower" transform="translate(123 107) scale(.65)"/>
+    <use href="#flower" transform="translate(37 61) scale(.55)"/>
+
+    <circle cx="95" cy="163" r="2" fill="#e7e7ec"/>
+    <circle cx="77" cy="179" r="2" fill="#e7e7ec"/>
+    <circle cx="115" cy="149" r="1.5" fill="#e7e7ec"/>
+  </g>
+</defs>
+
+<rect x="8" y="8" width="384" height="604"
+      rx="1" fill="none"
+      stroke="url(#silver)" stroke-width="1.5"/>
+
+<rect x="15" y="15" width="370" height="590"
+      fill="none" stroke="#dad9df"
+      stroke-opacity=".65" stroke-width=".6"/>
+
+<g opacity=".95">
+  <use href="#vine" transform="translate(8 8)"/>
+  <use href="#vine" transform="translate(392 8) scale(-1 1)"/>
+  <use href="#vine" transform="translate(8 612) scale(1 -1)"/>
+  <use href="#vine" transform="translate(392 612) scale(-1 -1)"/>
+</g>
+
+<g fill="none" stroke="url(#silver)" stroke-width="1.4">
+  <path d="M 150 27 Q 200 8 250 27"/>
+  <path d="M 150 593 Q 200 612 250 593"/>
+  <path d="M 25 260 Q 8 310 25 360"/>
+  <path d="M 375 260 Q 392 310 375 360"/>
+</g>
+
+<use href="#flower" transform="translate(200 30) scale(.65)"/>
+<use href="#flower" transform="translate(200 590) scale(.65)"/>
+
+<g fill="#d5d4dc" opacity=".7">
+  <circle cx="200" cy="62" r="2"/>
+  <circle cx="200" cy="558" r="2"/>
+  <circle cx="34" cy="310" r="2"/>
+  <circle cx="366" cy="310" r="2"/>
+</g>
+</svg>

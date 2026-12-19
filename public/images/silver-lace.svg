@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620">
+<defs>
+  <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset=".45" stop-color="#b8b7c1"/>
+    <stop offset="1" stop-color="#e6e5ed"/>
+  </linearGradient>
+
+  <g id="petal" fill="none" stroke="url(#silver)" stroke-width="1.1">
+    <path d="M0 0 C-17 -12 -15 -32 0 -38 C15 -32 17 -12 0 0Z"/>
+    <path d="M0 -2 Q-5 -20 0 -35" stroke-width=".55"/>
+  </g>
+
+  <g id="rose">
+    <g fill="#d7d5df" fill-opacity=".17" stroke="#e2e0e9" stroke-width="1.05">
+      <path d="M0 0 C-20 -14 -13 -31 0 -27 C13 -31 20 -14 0 0Z"/>
+      <path d="M0 0 C-20 -14 -13 -31 0 -27 C13 -31 20 -14 0 0Z" transform="rotate(45)"/>
+      <path d="M0 0 C-20 -14 -13 -31 0 -27 C13 -31 20 -14 0 0Z" transform="rotate(90)"/>
+      <path d="M0 0 C-20 -14 -13 -31 0 -27 C13 -31 20 -14 0 0Z" transform="rotate(135)"/>
+      <path d="M0 0 C-20 -14 -13 -31 0 -27 C13 -31 20 -14 0 0Z" transform="rotate(180)"/>
+      <path d="M0 0 C-20 -14 -13 -31 0 -27 C13 -31 20 -14 0 0Z" transform="rotate(225)"/>
+      <path d="M0 0 C-20 -14 -13 -31 0 -27 C13 -31 20 -14 0 0Z" transform="rotate(270)"/>
+      <path d="M0 0 C-20 -14 -13 -31 0 -27 C13 -31 20 -14 0 0Z" transform="rotate(315)"/>
+    </g>
+    <circle r="7" fill="#9e9ca8" stroke="#f0eef4" stroke-width="1.3"/>
+    <path d="M-4 0 Q0 -7 4 0 Q0 5 -3 1" fill="none" stroke="#f7f6fa"/>
+  </g>
+
+  <g id="leaf" fill="#b9b7c3" fill-opacity=".22"
+     stroke="#dedce5" stroke-width="1">
+    <path d="M0 0 Q-12 -19 3 -32 Q17 -14 0 0Z"/>
+    <path d="M0 0 Q1 -15 3 -28" fill="none" stroke-width=".6"/>
+  </g>
+
+  <g id="vine" fill="none" stroke="url(#silver)" stroke-linecap="round">
+    <path d="M0 0 C30 20 45 55 20 80 S5 135 55 157
+             S120 130 100 105 S60 110 77 126"
+          stroke-width="2.2"/>
+    <path d="M0 0 C60 13 100 30 120 73 S165 111 190 76"
+          stroke-width="1.7"/>
+    <path d="M30 30 C20 70 70 85 86 61 S72 31 57 49"
+          stroke-width="1.2"/>
+    <path d="M120 73 Q142 56 159 37 Q175 20 191 23"
+          stroke-width="1.5"/>
+    <path d="M15 61 Q45 48 55 26
+             M48 93 Q82 81 90 49
+             M95 120 Q128 118 140 90"
+          stroke-width="1"/>
+  </g>
+
+  <g id="laceTopLeft">
+    <use href="#vine"/>
+    <use href="#rose" transform="translate(22 34) scale(.83)"/>
+    <use href="#rose" transform="translate(92 63) scale(.95)"/>
+    <use href="#rose" transform="translate(54 139) scale(.65)"/>
+    <use href="#rose" transform="translate(164 39) scale(.60)"/>
+    <use href="#leaf" transform="translate(40 81) rotate(28)"/>
+    <use href="#leaf" transform="translate(69 102) rotate(-35)"/>
+    <use href="#leaf" transform="translate(126 87) rotate(55)"/>
+    <use href="#leaf" transform="translate(152 58) rotate(-50)"/>
+    <use href="#petal" transform="translate(16 98) rotate(-33) scale(.6)"/>
+    <use href="#petal" transform="translate(109 138) rotate(40) scale(.6)"/>
+    <g stroke="#dedce6" fill="none" stroke-width=".65">
+      <path d="M0 22 Q60 9 100 40 T200 20"/>
+      <path d="M0 34 Q60 21 100 52 T200 32"/>
+      <path d="M0 46 Q60 33 100 64 T200 44"/>
+      <path d="M0 58 Q60 45 100 76 T200 56"/>
+    </g>
+  </g>
+</defs>
+
+<!-- Fine scalloped lace at the top -->
+<path d="M0 0 H400 V22
+         Q380 46 360 22
+         Q340 54 320 22
+         Q300 46 280 22
+         Q260 54 240 22
+         Q220 46 200 22
+         Q180 54 160 22
+         Q140 46 120 22
+         Q100 54 80 22
+         Q60 46 40 22
+         Q20 54 0 22Z"
+      fill="#dad8e3" fill-opacity=".15"
+      stroke="#eceaf0" stroke-width="1"/>
+
+<g opacity=".94">
+  <use href="#laceTopLeft" transform="translate(0 5)"/>
+  <use href="#laceTopLeft" transform="translate(400 5) scale(-1 1)"/>
+</g>
+
+<g opacity=".88">
+  <use href="#rose" transform="translate(200 17) scale(.76)"/>
+  <use href="#rose" transform="translate(200 67) scale(.48)"/>
+</g>
+
+<!-- Fine hanging lace strands -->
+<g stroke="#dad8e3" stroke-width=".75" fill="none" opacity=".75">
+  <path d="M45 3 Q57 86 32 165"/>
+  <path d="M355 3 Q343 86 368 165"/>
+  <path d="M120 6 Q135 82 110 123"/>
+  <path d="M280 6 Q265 82 290 123"/>
+  <path d="M175 6 Q184 42 176 81"/>
+  <path d="M225 6 Q216 42 224 81"/>
+</g>
+
+<!-- Bottom floral lace, denser than the upper section -->
+<g transform="translate(0 620) scale(1 -1)" opacity=".96">
+  <use href="#laceTopLeft" transform="translate(0 0)"/>
+  <use href="#laceTopLeft" transform="translate(400 0) scale(-1 1)"/>
+  <use href="#rose" transform="translate(200 24) scale(.85)"/>
+  <use href="#rose" transform="translate(200 65) scale(.53)"/>
+</g>
+
+<g stroke="#f4f2f7" stroke-width=".7" opacity=".65" fill="none">
+  <path d="M0 595 Q100 554 200 589 Q300 554 400 595"/>
+  <path d="M0 603 Q100 562 200 597 Q300 562 400 603"/>
+</g>
+</svg>

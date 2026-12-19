@@ -1,0 +1,41 @@
+{
+    "language":  "en",
+    "direction":  "ltr",
+    "mapUrl":  "",
+    "theme":  {
+                  "ivory":  "#f6f2ee",
+                  "dark":  "#24232a",
+                  "silver":  "#b7b7be",
+                  "envelopeLight":  "#55535a",
+                  "envelopeMid":  "#35333a",
+                  "envelopeDark":  "#222126",
+                  "bodyFont":  "\u0027Cormorant Garamond\u0027, Georgia, serif",
+                  "scriptFont":  "\u0027Great Vibes\u0027, Georgia, cursive"
+              },
+    "labels":  {
+                   "weddingOf":  "The wedding of",
+                   "tapToOpen":  "Tap to open",
+                   "theDay":  "The Day",
+                   "date":  "Date",
+                   "time":  "Time",
+                   "venue":  "Venue",
+                   "countdown":  "Countdown",
+                   "until":  "Until our wedding day",
+                   "days":  "Days",
+                   "hours":  "Hours",
+                   "minutes":  "Minutes",
+                   "seconds":  "Seconds",
+                   "location":  "Location",
+                   "viewLocation":  "View location",
+                   "closing":  "We look forward to celebrating with you."
+               },
+    "groom":  "Ahmad",
+    "bride":  "Sara",
+    "date":  "2027-03-20T18:00:00+04:30",
+    "displayDate":  "20 March 2027",
+    "time":  "6:00 PM",
+    "venue":  "Royal Wedding Hall",
+    "address":  "Kabul, Afghanistan",
+    "invitation":  "Together with our families, we joyfully invite you to celebrate our wedding.",
+    "music":  ""
+}
