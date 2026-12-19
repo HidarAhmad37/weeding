@@ -7,5 +7,6 @@ export const wedding = {
   venue: "Uranos Wedding Hall - Serina",
   address: "Kabul, Afghanistan, Kabul Airport Road, Serina Hotel",
   invitation: "Together with our families, we joyfully invite you to celebrate our wedding.",
-  music: "/music/wedding.mp3"
+  music: "/music/wedding.mp3",
+  mapUrl: "https://www.google.com/maps/search/?api=1&query=34.56823756839353,69.17571955251506"
 }
