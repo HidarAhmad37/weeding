@@ -178,12 +178,16 @@ a:focus-visible {
 .bismillah-card {
   background: #541c1b;
   line-height: 0;
+  width: 100%;
+  aspect-ratio: 452 / 678;
+  overflow: hidden;
 }
 .bismillah-card img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: cover;
+  object-position: center;
 }
 .wedding-panel {
   position: relative;
@@ -192,9 +196,11 @@ a:focus-visible {
   flex-direction: column;
   justify-content: center;
   text-align: center;
-  min-height: 700px;
-  min-height: max(620px, min(850px, 100dvh));
-  padding: clamp(120px, 35vw, 180px) 22px;
+  width: 100%;
+  aspect-ratio: 452 / 678;
+  height: auto;
+  min-height: 0;
+  padding: 18% 22px 16%;
   overflow: hidden;
 }
 .wedding-panel.light,
@@ -202,7 +208,7 @@ a:focus-visible {
   background-color: transparent;
   background-image: url("/src/assets/Background_images.webp");
   background-position: center;
-  background-size: cover;
+  background-size: 100% 100%;
   background-repeat: no-repeat;
   color: #f4f1f4;
 }
@@ -386,7 +392,6 @@ h2 {
 }
 @media (max-width: 600px) {
   .wedding-panel {
-    min-height: max(560px, 88dvh);
-    padding: clamp(112px, 33vw, 155px) 20px;
+    padding: 18% 20px 16%;
   }
 }
