@@ -159,7 +159,7 @@ a:focus-visible {
 .wedding-panel.light,
 .wedding-panel.dark {
   background-color: transparent;
-  background-image: url("/src/assets/Background_images.jpg");
+  background-image: url("/src/assets/Background_images.webp");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
