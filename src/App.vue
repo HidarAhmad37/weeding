@@ -4,6 +4,7 @@ import { gsap } from 'gsap'
 import { wedding } from './config/wedding'
 import introVideoUrl from './assets/into_video_Trim.mp4'
 import songUrl from './assets/song.mp3'
+import designCardUrl from './assets/Designer.webp'
 
 const scene = ref(null)
 const introVideo = ref(null)
@@ -125,7 +126,7 @@ onBeforeUnmount(() => {
 
     <div v-else ref="invitation" class="invitation-flow">
       <section class="bismillah-card" aria-label="Bismillah">
-        <img src="/src/assets/Designer.webp" alt="Bismillah and wedding couple" />
+        <img :src="designCardUrl" alt="Bismillah and wedding couple" />
       </section>
 
       <section class="wedding-panel light cover">

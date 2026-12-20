@@ -10,6 +10,47 @@ body {
   background: #541c1b;
 }
 
+#loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 18px;
+  background: #541c1b;
+  color: #f4dfad;
+  transition: opacity 0.55s ease, visibility 0.55s ease;
+}
+
+#loading-screen.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+#loading-screen p {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.loading-mark {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #f4dfad70;
+  border-top-color: #f4dfad;
+  border-radius: 50%;
+  animation: loading-turn 1s linear infinite;
+}
+
+@keyframes loading-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 body.fonts-loading #app {
   visibility: hidden;
 }

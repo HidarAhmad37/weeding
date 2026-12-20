@@ -6,12 +6,34 @@ import { createApp } from 'vue'
 import './style.css'
 import App from './App.vue'
 import { wedding } from './config/wedding'
-
-const FONT_LOAD_TIMEOUT_MS = 3000
+import designCardUrl from './assets/Designer.webp'
+import introVideoUrl from './assets/into_video_Trim.mp4'
+import backgroundUrl from './assets/Background_images.webp'
 
 function revealApp() {
   document.body.classList.remove('fonts-loading')
   document.body.classList.add('fonts-ready')
+  document.getElementById('loading-screen')?.classList.add('is-hidden')
+}
+
+function loadImage(url) {
+  return new Promise((resolve, reject) => {
+    const image = new Image()
+    image.onload = async () => {
+      try {
+        if (image.decode) await image.decode()
+      } catch {}
+      resolve()
+    }
+    image.onerror = reject
+    image.src = url
+  })
+}
+
+function loadVideo(url) {
+  return fetch(url).then(response => {
+    if (!response.ok) throw new Error(`Unable to preload video (${response.status})`)
+  })
 }
 
 async function start() {
@@ -24,7 +46,7 @@ async function start() {
       if (typeof config[key] === 'string') wedding[key] = config[key]
     }
     for (const key of ['theme','labels']) {
-      if (config[key] && typeof config[key] === 'object' && !Array.isArray(config[key])) {
+      if (config[key] && typeof config[key] === 'object' && !Array.isArray(config[key]) && typeof config[key] !== 'string') {
         const safe = Object.fromEntries(Object.entries(config[key]).filter(([k,v]) => !['__proto__','prototype','constructor'].includes(k) && typeof v === 'string'))
         wedding[key] = { ...wedding[key], ...safe }
       }
@@ -32,27 +54,29 @@ async function start() {
   } catch (error) {
     console.warn('Using bundled wedding configuration:', error.message)
   }
+
   document.documentElement.lang = wedding.language || 'en'
   document.documentElement.dir = wedding.direction === 'rtl' ? 'rtl' : 'ltr'
-  createApp(App).mount('#app')
 
   try {
-    await Promise.race([
-      (async () => {
-        await Promise.all([
-          document.fonts.load('400 16px "Cormorant Garamond"'),
-          document.fonts.load('500 16px "Cormorant Garamond"'),
-          document.fonts.load('600 16px "Cormorant Garamond"'),
-          document.fonts.load('400 16px "Great Vibes"')
-        ])
-        await document.fonts.ready
-      })(),
-      new Promise(resolve => window.setTimeout(resolve, FONT_LOAD_TIMEOUT_MS))
+    const assetResults = await Promise.allSettled([
+      Promise.all([
+        document.fonts.load('400 16px "Cormorant Garamond"'),
+        document.fonts.load('500 16px "Cormorant Garamond"'),
+        document.fonts.load('600 16px "Cormorant Garamond"'),
+        document.fonts.load('400 16px "Great Vibes"')
+      ]),
+      document.fonts.ready,
+      loadImage(designCardUrl),
+      loadImage(backgroundUrl),
+      loadVideo(introVideoUrl)
     ])
-  } catch (error) {
-    console.warn('Unable to wait for all fonts:', error)
+    const failures = assetResults.filter(result => result.status === 'rejected')
+    if (failures.length) console.warn('Some invitation assets could not be prepared:', failures)
   } finally {
+    createApp(App).mount('#app')
     revealApp()
   }
 }
+
 start()
