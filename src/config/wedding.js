@@ -1,6 +1,6 @@
 export const wedding = {
   groom: "Haider Ahmad Barekzai",
-  bride: "Sarahat Aziz",
+  bride: "Sarahat Azizi",
   date: "2026-12-28T18:00:00+04:30",
   displayDate: "28 December 2026",
   time: "4:00 PM",
