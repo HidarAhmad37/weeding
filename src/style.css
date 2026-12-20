@@ -134,6 +134,16 @@ a:focus-visible {
   box-shadow: 0 0 70px #0007;
   position: relative;
 }
+.bismillah-card {
+  background: #541c1b;
+  line-height: 0;
+}
+.bismillah-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
 .wedding-panel {
   position: relative;
   isolation: isolate;
@@ -149,7 +159,7 @@ a:focus-visible {
 .wedding-panel.light,
 .wedding-panel.dark {
   background-color: transparent;
-  background-image: url("/src/assets/Background_images.PNG");
+  background-image: url("/src/assets/Background_images.jpg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;

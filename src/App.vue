@@ -124,6 +124,10 @@ onBeforeUnmount(() => {
     </section>
 
     <div v-else ref="invitation" class="invitation-flow">
+      <section class="bismillah-card" aria-label="Bismillah">
+        <img src="/images/bismillah-card.png" alt="Bismillah and wedding couple" />
+      </section>
+
       <section class="wedding-panel light cover">
         <div class="lace-edge top"></div><div class="lace-edge bottom"></div>
         <div class="panel-content">
