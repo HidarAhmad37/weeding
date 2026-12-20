@@ -1,11 +1,18 @@
-import '@fontsource/cormorant-garamond/400.css'
-import '@fontsource/cormorant-garamond/500.css'
-import '@fontsource/cormorant-garamond/600.css'
-import '@fontsource/great-vibes/400.css'
+import '@fontsource/cormorant-garamond/latin-400.css'
+import '@fontsource/cormorant-garamond/latin-500.css'
+import '@fontsource/cormorant-garamond/latin-600.css'
+import '@fontsource/great-vibes/latin-400.css'
 import { createApp } from 'vue'
 import './style.css'
 import App from './App.vue'
 import { wedding } from './config/wedding'
+
+const FONT_LOAD_TIMEOUT_MS = 3000
+
+function revealApp() {
+  document.body.classList.remove('fonts-loading')
+  document.body.classList.add('fonts-ready')
+}
 
 async function start() {
   try {
@@ -28,5 +35,24 @@ async function start() {
   document.documentElement.lang = wedding.language || 'en'
   document.documentElement.dir = wedding.direction === 'rtl' ? 'rtl' : 'ltr'
   createApp(App).mount('#app')
+
+  try {
+    await Promise.race([
+      (async () => {
+        await Promise.all([
+          document.fonts.load('400 16px "Cormorant Garamond"'),
+          document.fonts.load('500 16px "Cormorant Garamond"'),
+          document.fonts.load('600 16px "Cormorant Garamond"'),
+          document.fonts.load('400 16px "Great Vibes"')
+        ])
+        await document.fonts.ready
+      })(),
+      new Promise(resolve => window.setTimeout(resolve, FONT_LOAD_TIMEOUT_MS))
+    ])
+  } catch (error) {
+    console.warn('Unable to wait for all fonts:', error)
+  } finally {
+    revealApp()
+  }
 }
 start()
