@@ -135,7 +135,6 @@ onBeforeUnmount(() => {
           <p class="small-text">{{ labels.weddingOf }}</p>
           <h1 ref="heading" tabindex="-1">{{ wedding.groom }}<span>&amp;</span>{{ wedding.bride }}</h1>
           <p class="intro-text">{{ wedding.invitation }}</p>
-          <p class="date-text">{{ wedding.displayDate }}</p>
           <a class="scroll-link" href="#the-day" aria-label="View wedding details">↓</a>
         </div>
       </section>
